@@ -21,6 +21,7 @@ MEMBERS_YML = ".github/scripts/members.yml"
 
 # 플랫폼 인식 별칭 (대괄호 안 사이트명 기준, 소문자+공백제거 후 비교)
 PROGRAMMERS_ALIASES = {"프로그래머스", "플그머", "programmers", "pgs", "sql"}
+BAEKJOON_ALIASES    = {"백준", "BOJ", "Baekjoon", "boj"}
 LEETCODE_ALIASES    = {"릿코드", "리트코드", "leetcode", "leet"}
 SWEA_ALIASES        = {"swea", "스웨아", "스웨어"}
 
@@ -51,6 +52,13 @@ UNIFIED_SCORE: dict[tuple[str, str], int] = {
     ("swea", "d6"):         6,
     ("swea", "d7"):         7,
     ("swea", "d8"):         8,
+    # 백준
+    ("boj", "bronze"): 1,
+    ("boj", "silver"): 2,
+    ("boj", "gold"):   3,
+    ("boj", "platinum"): 4,
+    ("boj", "diamond"): 5,
+    ("boj", "ruby"): 6,
 }
 
 
@@ -132,6 +140,21 @@ def parse_readme_level(readme_path: str) -> tuple[str, str] | None:
                 if site in SWEA_ALIASES:
                     lv = re.search(r"D?(\d)", rest)
                     return ("swea", f"d{lv.group(1)}" if lv else "d1")
+
+                # ── 백준 ──
+                if site in BAEKJOON_ALIASES:
+                    if "B" in rest:
+                        return ("boj", "bronze")
+                    elif "S" in rest:
+                        return ("boj", "silver")
+                    elif "G" in rest:
+                        return ("boj", "gold")
+                    elif "P" in rest:
+                        return ("boj", "platinum")
+                    elif "D" in rest:
+                        return ("boj", "diamond")
+                    elif "R" in rest:
+                        return ("boj", "ruby")
 
                 return ("unknown", "unknown")
     except Exception:
