@@ -1,31 +1,31 @@
-# [PGS - Lv1] 01_예산
+# [PGS - Lv1] 02_약수의 개수와 덧셈
 
 ## ⏰**time**
-15분
+10분
 
 ## :pushpin: **Algorithm**
-정렬
+수학
 
 ## ⏲️**Time Complexity**
-$O(NlogN)$
+$O(N)$
 
 ## :round_pushpin: **Logic**
-1. 정렬 후 작은 것 순서대로 예산에서 빼가며 더이상 뺼 수 없을 떄, 탈출한다.
+1. 약수의 개수가 홀수인 수는 제곱수뿐
+2. 제곱수이면 약수의 개수가 홀수라는 뜻이므로 Answer - i
+3. 그 외먄 약수의 개수가 짝수 answer + i
    ```cpp
-   sort(d.begin(), d.end());
-   
-   for(int i = 0; i < d.size(); i++)
-   {
-       if(budget - d[i] >= 0)
-       {
-           budget -= d[i];
-           answer++;
+   for (int i = left; i <= right; ++i) {
+       int root = static_cast<int>(sqrt(i));
+       if (root * root == i) {
+           answer -= i;
+       } else {
+           answer += i;
        }
    }
    ```
 
 ## :black_nib: **Review**
-- 오늘은 11월 22일 일요일!
+- 
 
 ## 📡 Link
-[프로그래머스 Lv1 예산](https://school.programmers.co.kr/learn/courses/30/lessons/12982)
+[프로그래머스 Lv1 약수의 개수와 덧셈](https://school.programmers.co.kr/learn/courses/30/lessons/77884)
