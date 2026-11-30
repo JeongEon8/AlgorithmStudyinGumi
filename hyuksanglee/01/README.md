@@ -1,12 +1,12 @@
-# [PGS - Lv2] 01_[PCCP 기출문제] 3번 충돌위험 찾기
+# [백준 - G5] 1038. 감소하는 수
 
 ## ⏰**time**
 
-- 1시간 
+- 30분
 
 ## :pushpin: **Algorithm**
 
-- 큐
+- dfs
 
 ## ⏲️**Time Complexity**
 
@@ -14,36 +14,22 @@ $O(N)$
 
 ## :round_pushpin: **Logic**
 
-1. 가야하는 지점(route)에서 하나씩 꺼내서 좌표를 찾고 이동좌표를 큐에 담는다
-2. 각각의 지점에서 출바하는 것을 큐에 담은 다음 하나씩 꺼내서 같은 지점이 있으면 카운터 해준다.
-3. 카운트 해준 값을 출력
+1. 먼저 감소하는 수를 하나씩 1~9까지 탐색하면서 배열에 넣어준다.
+    - dfs 탐색으로 이전에 선택한 수보다 작은수를 넣어서 배열에 추가
+    - 탐색을 시작하기전에 사용 여부를 체크해서 중복을 막는다
+2. 탐색이 다되면 정렬을 시켜주고 찾는 인덱스를 출력해주면 된다.
    ```
-   static Queue<int[]> find(int[] route) {
-           Queue<int[]> queue = new LinkedList<>();
-   
-           int pre = route[0] - 1;
-   
-           int pr = points[pre][0];
-           int pc = points[pre][1];
-   
-           queue.offer(new int[]{pr, pc});
-   
-           for (int i = 1; i < route.length; i++) {
-               int next = route[i] - 1;
-   
-               int nr = points[next][0];
-               int nc = points[next][1];
-   
-               while (pr != nr) {
-                   pr += (pr < nr) ? 1 : -1;
-                   queue.offer(new int[]{pr, pc});
-               }
-   
-               while (pc != nc) {
-                   pc += (pc < nc) ? 1 : -1;
-                   queue.offer(new int[]{pr, pc});
-               }
-           }
+   static void dfs(int n, long total) {
+        if (n == 0) {
+            return;
+        }
+
+        for (int i = 0; i < n; i++) {
+            long result = total * 10 + i;
+            arr.add(result);
+            dfs(i, result);
+        }
+    }
    
           
    ```
@@ -54,4 +40,4 @@ $O(N)$
 
 ## 📡 Link
 
-https://school.programmers.co.kr/learn/courses/30/lessons/340211
+https://acmicpc.net/problem/1038
