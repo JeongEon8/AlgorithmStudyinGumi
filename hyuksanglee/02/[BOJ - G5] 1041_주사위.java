@@ -13,6 +13,18 @@ public class Baekjoon1041 {
         String[] temp = str.split(" ");
 
         long[] arr = new long[temp.length];
+		if (n == 1) {
+			Arrays.sort(arr);
+
+		    long sum = 0;
+		
+		    for (int i = 0; i < 5; i++) {
+		        sum += arr[i];
+		    }
+		
+		    System.out.println(sum);
+		    return;
+		}
 
         for (int i = 0; i < temp.length; i++) {
             arr[i] = Long.parseLong(temp[i]);
