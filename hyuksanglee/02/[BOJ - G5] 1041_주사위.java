@@ -13,6 +13,12 @@ public class Baekjoon1041 {
         String[] temp = str.split(" ");
 
         long[] arr = new long[temp.length];
+		
+
+        for (int i = 0; i < temp.length; i++) {
+            arr[i] = Long.parseLong(temp[i]);
+        }
+
 		if (n == 1) {
 			Arrays.sort(arr);
 
@@ -25,10 +31,6 @@ public class Baekjoon1041 {
 		    System.out.println(sum);
 		    return;
 		}
-
-        for (int i = 0; i < temp.length; i++) {
-            arr[i] = Long.parseLong(temp[i]);
-        }
         long[] min = new long[3];
 
         min[0] = Math.min(arr[0], arr[5]);
