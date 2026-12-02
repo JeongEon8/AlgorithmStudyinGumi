@@ -10,17 +10,17 @@
 | 아이디 | 목표 | 달성 여부 | 벌금 |
 | ------ | ---- | :-------: | :--: |
 | [양성원(YSW-Yang)](https://github.com/YSW-Yang) | 백준 골드 1개 | ❌ | 💸10,000원 |
-| [이상혁(hyuksanglee)](https://github.com/hyuksanglee) | 백준 골드 2개 | ❌ | 💸10,000원 |
+| [이상혁(hyuksanglee)](https://github.com/hyuksanglee) | 백준 골드 1개 | ❌ | 💸10,000원 |
 | [정유진(breadbirds)](https://github.com/breadbirds) | 백준 실버 1개 | ❌ | 💸10,000원 |
 | [정찬우(Jhanoo)](https://github.com/Jhanoo) | 백준 골드 2개 | ❌ | 💸10,000원 |
-| [김정언(JeongEon)](https://github.com/JeongEon8) | (취업자배려전형) 프로그래머스 Lv1 1개 or 백준 실버 1개 | ✅ | ✨굳✨ |
+| [김정언(JeongEon)](https://github.com/JeongEon8) | (취업자배려전형) 백준 실버 1개 | ❌ | 💸10,000원 |
 | [이서현(kizizip)](https://github.com/kizizip) | (취업자배려전형) | - | - |
 | [이승지(bmlsj)](https://github.com/bmlsj) | (취업자배려전형) 백준 실버 1개 | ❌ | 💸10,000원 |
 | [장홍준(ajang369)](https://github.com/ajang369) | (취업자배려전형) | - | - |
 | [한아영(hanayoung)](https://github.com/hanayoung) | (취업자배려전형) 백준 실버 1개 | ❌ | 💸10,000원 |
 | [황선혁(HwangSeonHyeok)](https://github.com/HwangSeonHyeok) | (취업자배려전형) 백준 실버 1개 | ❌ | 💸10,000원 |
 
-> 📅 26.11.24 ~ 26.11.30 20:00 KST 기준
+> 📅 26.12.01 ~ 26.12.07 20:00 KST 기준
 <!-- STATS_END -->
 
 <br>
