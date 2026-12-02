@@ -28,8 +28,8 @@ members:
   - display: "[이상혁(hyuksanglee)](https://github.com/hyuksanglee)"
     folder: "hyuksanglee"
     name: "이상혁"
-    goal: "baekjoon,gold,2"
-    goal_text: "백준 골드 2개"
+    goal: "baekjoon,gold,1"
+    goal_text: "백준 골드 1개"
     exempt: false
 
   - display: "[정유진(breadbirds)](https://github.com/breadbirds)"
@@ -49,8 +49,8 @@ members:
   - display: "[김정언(JeongEon)](https://github.com/JeongEon8)"
     folder: "JeongEon8"
     name: "김정언"
-    goal: "programmers,lv1,1 OR baekjoon,silver,1"
-    goal_text: "(취업자배려전형) 프로그래머스 Lv1 1개 or 백준 실버 1개"
+    goal: "baekjoon,silver,1"
+    goal_text: "(취업자배려전형) 백준 실버 1개"
     exempt: false
 
   - display: "[이서현(kizizip)](https://github.com/kizizip)"

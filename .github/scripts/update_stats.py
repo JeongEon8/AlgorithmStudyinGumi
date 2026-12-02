@@ -21,9 +21,24 @@ MEMBERS_YML = ".github/scripts/members.yml"
 
 # 플랫폼 인식 별칭 (대괄호 안 사이트명 기준, 소문자+공백제거 후 비교)
 PROGRAMMERS_ALIASES = {"프로그래머스", "플그머", "programmers", "pgs", "sql"}
-BAEKJOON_ALIASES    = {"백준", "BOJ", "Baekjoon", "boj"}
+BAEKJOON_ALIASES    = {"백준", "boj", "baekjoon"}
 LEETCODE_ALIASES    = {"릿코드", "리트코드", "leetcode", "leet"}
 SWEA_ALIASES        = {"swea", "스웨아", "스웨어"}
+PLATFORM_CANONICAL_NAMES = {
+    alias.lower().replace(" ", ""): canonical
+    for canonical, aliases in (
+        ("programmers", PROGRAMMERS_ALIASES),
+        ("boj", BAEKJOON_ALIASES),
+        ("leetcode", LEETCODE_ALIASES),
+        ("swea", SWEA_ALIASES),
+    )
+    for alias in aliases
+}
+
+
+def normalize_platform(platform: str) -> str:
+    normalized = platform.lower().replace(" ", "")
+    return PLATFORM_CANONICAL_NAMES.get(normalized, normalized)
 
 # ─────────────────────────────────────────────────────
 # 동급 레벨 변환 테이블 (공통 점수로 비교)
@@ -143,18 +158,27 @@ def parse_readme_level(readme_path: str) -> tuple[str, str] | None:
 
                 # ── 백준 ──
                 if site in BAEKJOON_ALIASES:
-                    if "B" in rest:
-                        return ("boj", "bronze")
-                    elif "S" in rest:
-                        return ("boj", "silver")
-                    elif "G" in rest:
-                        return ("boj", "gold")
-                    elif "P" in rest:
-                        return ("boj", "platinum")
-                    elif "D" in rest:
-                        return ("boj", "diamond")
-                    elif "R" in rest:
-                        return ("boj", "ruby")
+                    for labels, level in (
+                        (("bronze", "브론즈"), "bronze"),
+                        (("silver", "실버"), "silver"),
+                        (("gold", "골드"), "gold"),
+                        (("platinum", "플래티넘"), "platinum"),
+                        (("diamond", "다이아몬드"), "diamond"),
+                        (("ruby", "루비"), "ruby"),
+                    ):
+                        if any(rest.startswith(label) for label in labels):
+                            return ("boj", level)
+
+                    rank = re.fullmatch(r"([bsgpdr])\d?", rest)
+                    if rank:
+                        return ("boj", {
+                            "b": "bronze",
+                            "s": "silver",
+                            "g": "gold",
+                            "p": "platinum",
+                            "d": "diamond",
+                            "r": "ruby",
+                        }[rank.group(1)])
 
                 return ("unknown", "unknown")
     except Exception:
@@ -174,7 +198,8 @@ def parse_single_goal(goal_str: str) -> dict | None:
     if len(parts) != 3:
         return None
     platform, level, count = parts
-    return {"platform": platform.lower(), "level": level.lower(), "count": int(count)}
+    platform = normalize_platform(platform)
+    return {"platform": platform, "level": level.lower(), "count": int(count)}
 
 
 def parse_goals(goal_raw: str) -> dict:
