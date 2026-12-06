@@ -18,7 +18,7 @@
 | [이승지(bmlsj)](https://github.com/bmlsj) | (취업자배려전형) 백준 실버 1개 | ❌ | 💸10,000원 |
 | [장홍준(ajang369)](https://github.com/ajang369) | (취업자배려전형) | - | - |
 | [한아영(hanayoung)](https://github.com/hanayoung) | (취업자배려전형) 백준 실버 1개 | ✅ | ✨굳✨ |
-| [황선혁(HwangSeonHyeok)](https://github.com/HwangSeonHyeok) | (취업자배려전형) 백준 실버 1개 | ❌ | 💸10,000원 |
+| [황선혁(HwangSeonHyeok)](https://github.com/HwangSeonHyeok) | (취업자배려전형) 백준 실버 1개 | ✅ | ✨굳✨ |
 
 > 📅 26.12.01 ~ 26.12.07 20:00 KST 기준
 <!-- STATS_END -->
