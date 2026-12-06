@@ -15,7 +15,7 @@
 | [정찬우(Jhanoo)](https://github.com/Jhanoo) | 백준 골드 2개 | ❌ | 💸10,000원 |
 | [김정언(JeongEon)](https://github.com/JeongEon8) | (취업자배려전형) 백준 실버 1개 | ✅ | ✨굳✨ |
 | [이서현(kizizip)](https://github.com/kizizip) | (취업자배려전형) | - | - |
-| [이승지(bmlsj)](https://github.com/bmlsj) | (취업자배려전형) 백준 실버 1개 | ❌ | 💸10,000원 |
+| [이승지(bmlsj)](https://github.com/bmlsj) | (취업자배려전형) 백준 실버 1개 | ✅ | ✨굳✨ |
 | [장홍준(ajang369)](https://github.com/ajang369) | (취업자배려전형) | - | - |
 | [한아영(hanayoung)](https://github.com/hanayoung) | (취업자배려전형) 백준 실버 1개 | ✅ | ✨굳✨ |
 | [황선혁(HwangSeonHyeok)](https://github.com/HwangSeonHyeok) | (취업자배려전형) 백준 실버 1개 | ✅ | ✨굳✨ |
