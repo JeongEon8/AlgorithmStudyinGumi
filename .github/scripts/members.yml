@@ -35,15 +35,15 @@ members:
   - display: "[정유진(breadbirds)](https://github.com/breadbirds)"
     folder: "breadbirds"
     name: "정유진"
-    goal: "baekjoon,silver,1"
-    goal_text: "백준 실버 1개"
-    exempt: false
+    goal: ""
+    goal_text: "1월 4일 복귀"
+    exempt: true
 
   - display: "[정찬우(Jhanoo)](https://github.com/Jhanoo)"
     folder: "Jhanoo"
     name: "정찬우"
-    goal: "baekjoon,gold,2"
-    goal_text: "백준 골드 2개"
+    goal: "baekjoon,gold,1"
+    goal_text: "백준 골드 1개"
     exempt: false
 
   - display: "[김정언(JeongEon)](https://github.com/JeongEon8)"
@@ -77,9 +77,9 @@ members:
   - display: "[한아영(hanayoung)](https://github.com/hanayoung)"
     folder: "hanayoung"
     name: "한아영"
-    goal: "baekjoon,silver,1"
-    goal_text: "(취업자배려전형) 백준 실버 1개"
-    exempt: false
+    goal: ""
+    goal_text: "(취업자배려전형) 한 주 쉬기"
+    exempt: true
 
   - display: "[황선혁(HwangSeonHyeok)](https://github.com/HwangSeonHyeok)"
     folder: "HwangSeonHyeok"
