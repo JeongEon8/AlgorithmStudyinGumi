@@ -10,7 +10,7 @@
 | 아이디 | 목표 | 달성 여부 | 벌금 |
 | ------ | ---- | :-------: | :--: |
 | [양성원(YSW-Yang)](https://github.com/YSW-Yang) | 백준 골드 1개 | ❌ | 💸10,000원 |
-| [이상혁(hyuksanglee)](https://github.com/hyuksanglee) | 백준 골드 1개 | ❌ | 💸10,000원 |
+| [이상혁(hyuksanglee)](https://github.com/hyuksanglee) | 백준 골드 1개 | ✅ | ✨굳✨ |
 | [정유진(breadbirds)](https://github.com/breadbirds) | 백준 실버 1개 | ❌ | 💸10,000원 |
 | [정찬우(Jhanoo)](https://github.com/Jhanoo) | 백준 골드 2개 | ❌ | 💸10,000원 |
 | [김정언(JeongEon)](https://github.com/JeongEon8) | (취업자배려전형) 백준 실버 1개 | ✅ | ✨굳✨ |
