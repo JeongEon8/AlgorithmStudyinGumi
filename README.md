@@ -9,7 +9,7 @@
 <!-- STATS_START -->
 | 아이디 | 목표 | 달성 여부 | 벌금 |
 | ------ | ---- | :-------: | :--: |
-| [양성원(YSW-Yang)](https://github.com/YSW-Yang) | 백준 골드 1개 | ❌ | 💸10,000원 |
+| [양성원(YSW-Yang)](https://github.com/YSW-Yang) | 백준 골드 1개 | ✅ | ✨굳✨ |
 | [이상혁(hyuksanglee)](https://github.com/hyuksanglee) | 백준 골드 1개 | ❌ | 💸10,000원 |
 | [정유진(breadbirds)](https://github.com/breadbirds) | 1월 4일 복귀 | - | - |
 | [정찬우(Jhanoo)](https://github.com/Jhanoo) | 백준 골드 1개 | ❌ | 💸10,000원 |
